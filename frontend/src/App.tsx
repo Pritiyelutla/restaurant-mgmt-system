@@ -14,7 +14,7 @@ function App() {
     <>
       <div className='min-h-screen bg-gray-100'>
         <Routes>
-          <Route path='/login' element={<Login/>} />
+          <Route path='/' element={<Login/>} />
 
           <Route path='/restaurants' element={
             <ProtectedRoute>

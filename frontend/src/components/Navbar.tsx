@@ -7,24 +7,15 @@ function Navbar() {
 
   const handleLogout = () => {
     localStorage.removeItem("token");
-    navigate("/login");
+    navigate("/");
   };
 
-  if (!user) return null; // 👈 hide navbar if not logged in
+  if (!user) return null; 
 
   return (
     <nav className="bg-blue-600 text-white p-4 flex justify-between">
       <div className="space-x-4">
 
-        {/* ADMIN sees everything */}
-        {/* {user.role === "ADMIN" && (
-          <>
-            <Link to="/restaurants">Restaurants</Link>
-            <Link to="/restaurants/create">Create Restaurant</Link>
-            <Link to="/order">Orders</Link>
-            <Link to="/payment">Payment</Link>
-          </>
-        )} */}
 
         {(user.role === "ADMIN" || user.role === "MANAGER" || user.role === "MEMBER") && (
         <Link to="/restaurants">Restaurants</Link>
