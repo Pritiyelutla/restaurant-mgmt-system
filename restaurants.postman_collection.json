@@ -1,0 +1,561 @@
+{
+  "info": {
+    "_postman_id": "96b28da2-ad20-4aa4-bae8-32ffc8d335d5",
+    "name": "restaurants",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "33263225"
+  },
+  "item": [
+    {
+      "name": "http://localhost:3000/restaurants",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOjEsImNvdW50cnkiOiJJTkRJQSIsInJvbGUiOiJBRE1JTiIsImlhdCI6MTc3MTA1MTU4NSwiZXhwIjoxNzcxMDU1MTg1fQ.3YNV8ulPhbVs_tVOaZ_xOgGvTpFlpjIrKsyz1pnBQqU",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"name\": \"Swadeshi Tadka\",\r\n    \"cuisine\": \"Indian\",\r\n    \"country\": \"INDIA\",\r\n    \"menu\": [\r\n        {\r\n            \"itemName\": \"Paneer Tikka Masala\",\r\n            \"price\": 300\r\n        },\r\n        {\r\n            \"itemName\": \"Chicken Tikka Masala\",\r\n            \"price\": 350\r\n        }\r\n    ]\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3000/restaurants",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "restaurants"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://localhost:3000/users",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOjEsImNvdW50cnkiOiJJTkRJQSIsInJvbGUiOiJBRE1JTiIsImlhdCI6MTc3MDg4Njk0MywiZXhwIjoxNzcwODkwNTQzfQ._6ddB0HotsXd-4HR08wPgShsTYpm4JCRqu3qJ-Snkl4",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/users",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "users"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://localhost:3000/auth/login",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"gmail\" : \"priti@gmail.com\",\r\n    \"password\": \"Priti@123\"\r\n}\r\n\r\n// {  \r\n// \"email\": \"manager1@gmail.com\",\r\n//   \"password\": \"Manager@123\"\r\n// }\r\n\r\n// {  \r\n// \"email\": \"member1@gmail.com\",\r\n//   \"password\": \"Member@123\"\r\n// }",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3000/auth/login",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "auth",
+            "login"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://localhost:3000/users/register",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"email\": \"member1@gmail.com\",\r\n  \"password\": \"Member@123\",\r\n  \"name\": \"Member 1\",\r\n  \"role\": \"MEMBER\",\r\n  \"country\": \"INDIA\"\r\n}\r\n",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3000/users/register",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "users",
+            "register"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "New Request",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOjEsImNvdW50cnkiOiJJTkRJQSIsInJvbGUiOiJBRE1JTiIsImlhdCI6MTc3MTA1MTU4NSwiZXhwIjoxNzcxMDU1MTg1fQ.3YNV8ulPhbVs_tVOaZ_xOgGvTpFlpjIrKsyz1pnBQqU",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/orders",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "orders"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://localhost:3000/orders",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOjEsImNvdW50cnkiOiJJTkRJQSIsInJvbGUiOiJBRE1JTiIsImlhdCI6MTc3MTA1MTU4NSwiZXhwIjoxNzcxMDU1MTg1fQ.3YNV8ulPhbVs_tVOaZ_xOgGvTpFlpjIrKsyz1pnBQqU",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/orders",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "orders"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://localhost:3000/orders",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOjEsImNvdW50cnkiOiJJTkRJQSIsInJvbGUiOiJBRE1JTiIsImlhdCI6MTc3MTA1MTU4NSwiZXhwIjoxNzcxMDU1MTg1fQ.3YNV8ulPhbVs_tVOaZ_xOgGvTpFlpjIrKsyz1pnBQqU",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3000/orders",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "orders"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://localhost:3000/orders/2/checkout",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOjEsImNvdW50cnkiOiJJTkRJQSIsInJvbGUiOiJBRE1JTiIsImlhdCI6MTc3MTA1MTU4NSwiZXhwIjoxNzcxMDU1MTg1fQ.3YNV8ulPhbVs_tVOaZ_xOgGvTpFlpjIrKsyz1pnBQqU",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": ""
+        },
+        "url": {
+          "raw": "http://localhost:3000/orders/2/checkout",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "orders",
+            "2",
+            "checkout"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://localhost:3000/orders/6/cancel",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOjEsImNvdW50cnkiOiJJTkRJQSIsInJvbGUiOiJBRE1JTiIsImlhdCI6MTc3MTA1MTU4NSwiZXhwIjoxNzcxMDU1MTg1fQ.3YNV8ulPhbVs_tVOaZ_xOgGvTpFlpjIrKsyz1pnBQqU",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": ""
+        },
+        "url": {
+          "raw": "http://localhost:3000/orders/6/cancel",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "orders",
+            "6",
+            "cancel"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://localhost:3000/payment update",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOjEsImNvdW50cnkiOiJJTkRJQSIsInJvbGUiOiJBRE1JTiIsImlhdCI6MTc3MTA1MTU4NSwiZXhwIjoxNzcxMDU1MTg1fQ.3YNV8ulPhbVs_tVOaZ_xOgGvTpFlpjIrKsyz1pnBQqU",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"type\" : \"WALLET\",\r\n    \"maskedValue\" : \"bvdnfh\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3000/payment",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "payment"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://localhost:3000/restaurants",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOjEsImNvdW50cnkiOiJJTkRJQSIsInJvbGUiOiJBRE1JTiIsImlhdCI6MTc3MTA1MTU4NSwiZXhwIjoxNzcxMDU1MTg1fQ.3YNV8ulPhbVs_tVOaZ_xOgGvTpFlpjIrKsyz1pnBQqU",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"type\" : \"WALLET\",\r\n    \"maskedValue\" : \"bvdnfh\"\r\n}"
+        },
+        "url": {
+          "raw": "http://localhost:3000/restaurants",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "restaurants"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": " getRestaurantById",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOjEsImNvdW50cnkiOiJJTkRJQSIsInJvbGUiOiJBRE1JTiIsImlhdCI6MTc3MTA1MjU0OCwiZXhwIjoxNzcxMDU2MTQ4fQ.558AdC7HQdtrCxoFNoDlNtrlbCLV9eMXWI8KC_7JC7g",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"type\" : \"WALLET\",\r\n    \"maskedValue\" : \"bvdnfh\"\r\n}"
+        },
+        "url": {
+          "raw": "http://localhost:3000/restaurants/1",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "restaurants",
+            "1"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "update restaurant by id",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOjEsImNvdW50cnkiOiJJTkRJQSIsInJvbGUiOiJBRE1JTiIsImlhdCI6MTc3MTA1MjU0OCwiZXhwIjoxNzcxMDU2MTQ4fQ.558AdC7HQdtrCxoFNoDlNtrlbCLV9eMXWI8KC_7JC7g",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"id\": 1,\r\n    \"name\": \"Nirvana Cafe\",\r\n    \"cuisine\": \"chinese\",\r\n    \"country\": \"AMERICA\",\r\n    \"menu\": [\r\n        {\r\n            \"price\": 250,\r\n            \"itemName\": \"Veg Manchurian\"\r\n        },\r\n        {\r\n            \"price\": 300,\r\n            \"itemName\": \"Schezwan Fried rice\"\r\n        }\r\n    ],\r\n    \"createdAt\": \"2026-02-12T14:27:13.376Z\",\r\n    \"updateAt\": \"2026-02-12T14:27:13.376Z\"\r\n\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3000/restaurants/1",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "restaurants",
+            "1"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "delete restaurant by id",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOjEsImNvdW50cnkiOiJJTkRJQSIsInJvbGUiOiJBRE1JTiIsImlhdCI6MTc3MTA1MjU0OCwiZXhwIjoxNzcxMDU2MTQ4fQ.558AdC7HQdtrCxoFNoDlNtrlbCLV9eMXWI8KC_7JC7g",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "DELETE",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"id\": 1,\r\n    \"name\": \"Nirvana Cafe\",\r\n    \"cuisine\": \"chinese\",\r\n    \"country\": \"AMERICA\",\r\n    \"menu\": [\r\n        {\r\n            \"price\": 250,\r\n            \"itemName\": \"Veg Manchurian\"\r\n        },\r\n        {\r\n            \"price\": 300,\r\n            \"itemName\": \"Schezwan Fried rice\"\r\n        }\r\n    ],\r\n    \"createdAt\": \"2026-02-12T14:27:13.376Z\",\r\n    \"updateAt\": \"2026-02-12T14:27:13.376Z\"\r\n\r\n}"
+        },
+        "url": {
+          "raw": "http://localhost:3000/restaurants/3",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "restaurants",
+            "3"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "get user by id",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOjEsImNvdW50cnkiOiJJTkRJQSIsInJvbGUiOiJBRE1JTiIsImlhdCI6MTc3MTA1MjU0OCwiZXhwIjoxNzcxMDU2MTQ4fQ.558AdC7HQdtrCxoFNoDlNtrlbCLV9eMXWI8KC_7JC7g",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"id\": 1,\r\n    \"name\": \"Nirvana Cafe\",\r\n    \"cuisine\": \"chinese\",\r\n    \"country\": \"AMERICA\",\r\n    \"menu\": [\r\n        {\r\n            \"price\": 250,\r\n            \"itemName\": \"Veg Manchurian\"\r\n        },\r\n        {\r\n            \"price\": 300,\r\n            \"itemName\": \"Schezwan Fried rice\"\r\n        }\r\n    ],\r\n    \"createdAt\": \"2026-02-12T14:27:13.376Z\",\r\n    \"updateAt\": \"2026-02-12T14:27:13.376Z\"\r\n\r\n}"
+        },
+        "url": {
+          "raw": "http://localhost:3000/users/1",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "users",
+            "1"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "update users by id",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOjEsImNvdW50cnkiOiJJTkRJQSIsInJvbGUiOiJBRE1JTiIsImlhdCI6MTc3MTA1MjU0OCwiZXhwIjoxNzcxMDU2MTQ4fQ.558AdC7HQdtrCxoFNoDlNtrlbCLV9eMXWI8KC_7JC7g",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "PATCH",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"id\": 1,\r\n    \"email\": \"priti@gmail.com\",\r\n    \"name\": \"Priti Yelutla\",\r\n    \"password\": \"$2b$10$KUkMTl3rG3t9bWL7uxHKy.Feb1yYY9YYViedInK9Pp3M5dCJ1Fwmi\",\r\n    \"role\": \"ADMIN\",\r\n    \"country\": \"INDIA\",\r\n    \"createdAt\": \"2026-02-11T17:56:00.046Z\",\r\n    \"updatedAt\": \"2026-02-12T07:58:52.470Z\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3000/users/1",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "users",
+            "1"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
